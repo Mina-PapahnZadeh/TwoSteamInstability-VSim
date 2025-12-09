@@ -1,0 +1,1533 @@
+<SDFfile twostream>
+  <Tab Setup>
+    <Node root>
+      <strings>
+      kind = "Set"
+      </strings>
+      <attribs>
+      <TxHierAttribSet hiddenProps>
+      </TxHierAttribSet>
+      </attribs>
+      <SubItems items>
+        <AttribLeaf Description>
+          <strings>
+          short description = "Simulation Title"
+          description = "A one-sentence description of the simulation."
+          long description = "Multiple sentences that describe the simulation in detail.  One sentence might be on the method.  Another sentence might be on any special boundary conditions.  A third sentence might be on the required packages or the application area."
+          image = ""
+          thumbnail = ""
+          version = "10.0.0"
+          </strings>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+        </AttribLeaf>
+        <Set Constants>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <Constant PI>
+              <params>
+              value = 3.14159265358980e+00
+              </params>
+              <strings>
+              kind = "PI (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant PIO2>
+              <params>
+              value = 1.57079632679490e+00
+              </params>
+              <strings>
+              kind = "PIO2 (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant TWOPI>
+              <params>
+              value = 6.28318530717960e+00
+              </params>
+              <strings>
+              kind = "TWOPI (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant LIGHTSPEED>
+              <params>
+              value = 2.99792458000000e+08
+              </params>
+              <strings>
+              kind = "LIGHTSPEED (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant MU0>
+              <params>
+              value = 1.25663706143590e-06
+              </params>
+              <strings>
+              kind = "MU0 (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant ELEMCHARGE>
+              <params>
+              value = 1.60217648700000e-19
+              </params>
+              <strings>
+              kind = "ELEMCHARGE (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant ELECMASS>
+              <params>
+              value = 9.10938215000000e-31
+              </params>
+              <strings>
+              kind = "ELECMASS (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant PROTMASS>
+              <params>
+              value = 1.67262163700000e-27
+              </params>
+              <strings>
+              kind = "PROTMASS (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant MUONMASS>
+              <params>
+              value = 1.88353130000000e-28
+              </params>
+              <strings>
+              kind = "MUONMASS (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant KB>
+              <params>
+              value = 1.38065040000000e-23
+              </params>
+              <strings>
+              kind = "KB (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant EPSILON0>
+              <params>
+              value = 8.85418700000000e-12
+              </params>
+              <strings>
+              kind = "EPSILON0 (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant C2>
+              <params>
+              value = 8.98755179000000e+16
+              </params>
+              <strings>
+              kind = "C2 (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant ELECCHARGE>
+              <params>
+              value = -1.60217648700000e-19
+              </params>
+              <strings>
+              kind = "ELECCHARGE (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant ELECMASSEV>
+              <params>
+              value = 5.10998909847640e+05
+              </params>
+              <strings>
+              kind = "ELECMASSEV (built-in)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+            <Constant IONMASS>
+              <params>
+              value = 6.63000000000000e-26
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = "Argon_mass"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Constant>
+          </SubItems>
+        </Set>
+        <Set Parameters>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <Parameter Te>
+              <params>
+              value = 2.00000000000000e-01
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "0.2"
+              description = "eV"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter Ti>
+              <params>
+              value = 2.00000000000000e-01
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "0.2"
+              description = "eV"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter ne>
+              <params>
+              value = 1.00000000000000e+17
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "1e17"
+              description = ""
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter wpe>
+              <params>
+              value = 1.78398643610480e+10
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "sqrt(ne*ELEMCHARGE^2/EPSILON0/ELECMASS)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter Te_kelvin>
+              <params>
+              value = 2.32000000000000e+03
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "11600*Te"
+              description = ""
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter mi>
+              <params>
+              value = 1.67355000000000e-27
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "1.67355e-27"
+              description = ""
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter dt>
+              <params>
+              value = 2.39329734441390e-13
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "4.26961e-3/wpe"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter Cs>
+              <params>
+              value = 4.37488365458180e+03
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "sqrt(Te_kelvin*KB/mi)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter vte>
+              <params>
+              value = 1.87553733578430e+05
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "sqrt(Te*ELEMCHARGE/ELECMASS)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter nx>
+              <params>
+              value = 2.04800000000000e+03
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "2048.0"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter ny>
+              <params>
+              value = 2.56000000000000e+02
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "256.0"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter Lx>
+              <params>
+              value = 6.00000000000000e-03
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "0.006"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter Ly>
+              <params>
+              value = 5.00000000000000e-02
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "0.05"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter dx>
+              <params>
+              value = 2.93111871030780e-06
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "Lx/(nx-1)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter cfl_maximal_v>
+              <params>
+              value = 1.31287613504900e+06
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "vte*7"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter cfl_grid_vel>
+              <params>
+              value = 1.22471982729150e+07
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "dx/dt"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter cfl_ratio>
+              <params>
+              value = 9.32852532387460e+00
+              </params>
+              <strings>
+              kind = "User Defined"
+              description = ""
+              expression = "cfl_grid_vel/cfl_maximal_v"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+            <Parameter vti>
+              <params>
+              value = 4.37573314616650e+03
+              </params>
+              <strings>
+              kind = "User Defined"
+              expression = "sqrt(ELEMCHARGE*Ti/mi)"
+              description = "m/s"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </Parameter>
+          </SubItems>
+        </Set>
+        <AttribLeaf Basic Settings>
+          <options>
+          number of steps = 6268000
+          steps between dumps = 500
+          </options>
+          <strings>
+          surface meshing tolerance = "0.5"
+          cfl number = "0.95"
+          time step = "dt"
+          </strings>
+          <strvecs>
+          dump in groups of = ["1" "3"]
+          precision = ["double" "float"]
+          length unit = ["meter"]
+          use GPU (if found) = ["false"]
+          verbosity = ["information" "emergency" "alert" "critical" "error" "warning" "notice" "debug level 1" "debug level 2" "debug level 3"]
+          dimensionality = ["1" "3" "2"]
+          grid spacing = ["uniform"]
+          restore geometries = ["False" "True"]
+          MPI decomposition = ["default" "axis 0" "axis 1" "axis 2"]
+          PEC = ["solid" "hollow"]
+          </strvecs>
+          <attribs>
+          <coordinateSystem cartesian>
+          </coordinateSystem>
+          <fieldSolver electrostatic>
+            <options>
+            number of guard cells = 1
+            </options>
+          </fieldSolver>
+          <periodicDirections periodic x>
+          </periodicDirections>
+          <particles include particles>
+            <strings>
+            estimated max electron density = "2e17"
+            estimated min electron temperature (eV) = "0.05"
+            </strings>
+            <strvecs>
+            dump nodal fields = ["True" "False"]
+            </strvecs>
+          </particles>
+          <collisionsFramework no collisions>
+          </collisionsFramework>
+          <movingWindow no moving window>
+          </movingWindow>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+        </AttribLeaf>
+        <Set Functions>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+        </Set>
+        <Set SpaceTimeFunctions>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <SpaceTimeFunction vel_drifte>
+              <strings>
+              kind = "expression"
+              description = "Expression"
+              expression = "gauss(vte,2*vte)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </SpaceTimeFunction>
+            <SpaceTimeFunction vel_i>
+              <strings>
+              kind = "expression"
+              description = "Expression"
+              expression = "gauss(vti)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </SpaceTimeFunction>
+            <SpaceTimeFunction vel_e>
+              <strings>
+              kind = "expression"
+              description = "Expression"
+              expression = "gauss(vte)"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+              </TxHierAttribSet>
+              </attribs>
+            </SpaceTimeFunction>
+          </SubItems>
+        </Set>
+        <Set Materials>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+        </Set>
+        <Set Geometries>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <CSG CSG>
+              <params>
+              tessellation = 1.00000000000000e-02
+              </params>
+              <strings>
+              kind = "Construction Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                visibility = 1
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </CSG>
+            <CAD CAD>
+              <params>
+              tessellation = 1.00000000000000e-02
+              </params>
+              <strings>
+              kind = "Imported CAD"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                visibility = 1
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </CAD>
+          </SubItems>
+        </Set>
+        <Set Grids>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <Grid Grid>
+              <strings>
+              kind = "UniCart1D"
+              xMin = "0.0"
+              xMax = "Lx"
+              yMin = "0.0"
+              yMax = "Ly"
+              xCells = "nx"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                visibility = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+              <SubItems items>
+                <Geom plane>
+                  <strings>
+                  kind = "GridFace"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    visibility = 1
+                    </options>
+                    <params>
+                    scale = 1.00000000000000e+00
+                    </params>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Geom>
+              </SubItems>
+            </Grid>
+          </SubItems>
+        </Set>
+        <Set Field Dynamics>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+            <options>
+            required = 1
+            </options>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <Fields Fields>
+              <strings>
+              kind = "Field Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+              <SubItems items>
+                <Field Phi>
+                  <strings>
+                  kind = "Phi"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field Charge Density>
+                  <strings>
+                  kind = "Charge Density"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field Electric Field>
+                  <strings>
+                  kind = "Electric Field"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field Magnetic Field>
+                  <strings>
+                  kind = "Magnetic Field"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 0
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field Magnetic Field Intensity>
+                  <strings>
+                  kind = "Magnetic Field Intensity"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 0
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field externalElectricField>
+                  <strings>
+                  kind = "External Electric Field"
+                  description = ""
+                  </strings>
+                  <attribs>
+                  <fieldType electric field>
+                  </fieldType>
+                  <FieldSpecification "function defined ">
+                    <strings>
+                    description = ""
+                    component 0 = "0.0"
+                    component 1 = "0.0"
+                    component 2 = "0.0"
+                    </strings>
+                  </FieldSpecification>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 0
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field externalMagneticField>
+                  <strings>
+                  kind = "External Magnetic Field"
+                  description = ""
+                  </strings>
+                  <attribs>
+                  <fieldType magnetic>
+                  </fieldType>
+                  <FieldSpecification "function defined ">
+                    <strings>
+                    description = ""
+                    component 0 = "0.0"
+                    component 1 = "0.0"
+                    component 2 = "0.0"
+                    </strings>
+                  </FieldSpecification>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 0
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+                <Field Current Density>
+                  <strings>
+                  kind = "Current Density"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    required = 0
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </Field>
+              </SubItems>
+            </Fields>
+            <FieldBoundaryConditions FieldBoundaryConditions>
+              <strings>
+              kind = "Field Boundary Condition Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+              <SubItems items>
+                <FieldBoundaryCondition dirichlet0>
+                  <strings>
+                  kind = "Dirichlet"
+                  description = ""
+                  value = "0.0"
+                  </strings>
+                  <attribs>
+                  <boundarySurface "upper y ">
+                  </boundarySurface>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    required = 0
+                    deactivated = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </FieldBoundaryCondition>
+                <FieldBoundaryCondition dirichlet1>
+                  <strings>
+                  kind = "Dirichlet"
+                  description = ""
+                  value = "0.0"
+                  </strings>
+                  <attribs>
+                  <boundarySurface "lower y ">
+                  </boundarySurface>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    required = 0
+                    deactivated = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </FieldBoundaryCondition>
+              </SubItems>
+            </FieldBoundaryConditions>
+            <CurrentDistributions CurrentDistributions>
+              <strings>
+              kind = "Current Distributions Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 0
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </CurrentDistributions>
+            <RCSBox RCSBox>
+              <strings>
+              kind = "RCS Box"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 0
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </RCSBox>
+            <PoissonSolver PoissonSolver>
+              <strings>
+              kind = "Poisson Solver"
+              relative permittivity = "1.0"
+              </strings>
+              <attribs>
+              <Solver generalized minimal residual>
+                <options>
+                max iterations = 500
+                Krylov vector space size = 30
+                </options>
+                <params>
+                tolerance = 1.00000000000000e-08
+                </params>
+                <strvecs>
+                convergence metric = ["r0" "rhs" "Anorm" "noscaled" "sol"]
+                orthogonalization = ["classic" "modified"]
+                </strvecs>
+              </Solver>
+              <Preconditioner multigrid>
+                <options>
+                maximum levels = 10
+                smoother sweeps = 3
+                </options>
+                <params>
+                damping factor = 1.33300000000000e+00
+                threshold = 0.00000000000000e+00
+                </params>
+                <strvecs>
+                mg defaults = ["DD" "SA" "DD-ML" "Maxwell"]
+                smoother type = ["Gauss Seidel" "Chebyshev" "symmetric variable block Gauss Seidel" "Jacobi" "Aztec"]
+                when to smooth = ["both" "before" "after"]
+                coarse type = ["Jacobi" "KLU"]
+                increase or decrease = ["increasing" "decreasing"]
+                </strvecs>
+              </Preconditioner>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </PoissonSolver>
+            <TimeDependence TimeDependence>
+              <strings>
+              kind = "Time Dependence"
+              E-Field multiplier = "1.0"
+              B-Field multiplier = "1.0"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 0
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </TimeDependence>
+          </SubItems>
+        </Set>
+        <Set Particle Dynamics>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+            <options>
+            required = 1
+            </options>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <KineticParticles KineticParticles>
+              <strings>
+              kind = "Kinetic Particles Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+              <SubItems items>
+                <ParticleSpecies electrons>
+                  <strings>
+                  kind = "Electrons"
+                  nominal density = "1.e17"
+                  description = ""
+                  </strings>
+                  <attribs>
+                  <particleDynamics non-relativistic>
+                  </particleDynamics>
+                  <particleWeights constant weights>
+                  </particleWeights>
+                  <weightSetting computed weights>
+                    <strings>
+                    macroparticles per cell = "10000.0"
+                    </strings>
+                  </weightSetting>
+                  <TxHierAttribSet hiddenProps>
+                  </TxHierAttribSet>
+                  </attribs>
+                  <SubItems items>
+                    <ParticleLoader particleLoader0>
+                      <strings>
+                      kind = "Particle Loader"
+                      description = ""
+                      </strings>
+                      <attribs>
+                      <loadDensity relative density>
+                        <strings>
+                        relative density = "1.0"
+                        </strings>
+                      </loadDensity>
+                      <particleLoadPlacement bit-reversed>
+                      </particleLoadPlacement>
+                      <loadDuration initialize only>
+                      </loadDuration>
+                      <velocityDistribution functional velocity>
+                        <strings>
+                        u0 = "vel_drifte"
+                        u1 = "vel_e"
+                        u2 = "vel_e"
+                        </strings>
+                      </velocityDistribution>
+                      <volume cartesian 3d slab>
+                        <strings>
+                        xMin = "0.0"
+                        xMax = "Lx"
+                        yMin = "0.0"
+                        yMax = "0.5"
+                        zMin = "0.0"
+                        zMax = "0.0"
+                        </strings>
+                      </volume>
+                      <TxHierAttribSet hiddenProps>
+                        <options>
+                        visibility = 1
+                        </options>
+                      </TxHierAttribSet>
+                      </attribs>
+                    </ParticleLoader>
+                  </SubItems>
+                </ParticleSpecies>
+                <ParticleSpecies Ions>
+                  <strings>
+                  kind = "Charged Particles"
+                  nominal density = "1.e17"
+                  description = ""
+                  </strings>
+                  <attribs>
+                  <particleDynamics non-relativistic>
+                  </particleDynamics>
+                  <particleWeights constant weights>
+                  </particleWeights>
+                  <weightSetting computed weights>
+                    <strings>
+                    macroparticles per cell = "10000.0"
+                    </strings>
+                  </weightSetting>
+                  <molecule custom ion>
+                    <strings>
+                    mass [amu] = "1.0"
+                    charge number = "1."
+                    ionization energy [eV] = "13.6"
+                    </strings>
+                  </molecule>
+                  <TxHierAttribSet hiddenProps>
+                  </TxHierAttribSet>
+                  </attribs>
+                  <SubItems items>
+                    <ParticleLoader particleLoader0>
+                      <strings>
+                      kind = "Particle Loader"
+                      description = ""
+                      </strings>
+                      <attribs>
+                      <loadDensity relative density>
+                        <strings>
+                        relative density = "1.0"
+                        </strings>
+                      </loadDensity>
+                      <particleLoadPlacement bit-reversed>
+                      </particleLoadPlacement>
+                      <loadDuration initialize only>
+                      </loadDuration>
+                      <velocityDistribution functional velocity>
+                        <strings>
+                        u0 = "vel_i"
+                        u1 = "vel_i"
+                        u2 = "vel_i"
+                        </strings>
+                      </velocityDistribution>
+                      <volume cartesian 3d slab>
+                        <strings>
+                        xMin = "0.0"
+                        xMax = "Lx"
+                        yMin = "0.0"
+                        yMax = "0.5"
+                        zMin = "0.0"
+                        zMax = "0.0"
+                        </strings>
+                      </volume>
+                      <TxHierAttribSet hiddenProps>
+                        <options>
+                        visibility = 1
+                        </options>
+                      </TxHierAttribSet>
+                      </attribs>
+                    </ParticleLoader>
+                  </SubItems>
+                </ParticleSpecies>
+              </SubItems>
+            </KineticParticles>
+            <Fluids Fluids>
+              <strings>
+              kind = "Fluids Group"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Fluids>
+            <Collisions ReducedCollisions>
+              <strings>
+              kind = "Reduced"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 0
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </Collisions>
+            <Collisions Reactions>
+              <strings>
+              kind = "Full"
+              description = "The full interactions group allow more sophisticated particle, fluid and field interactions in either the legacy Monte Carlo or Reactions framework"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                isEstablished = 1
+                required = 0
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+              <SubItems items>
+                <InteractionType Particle Particle Collisions>
+                  <strings>
+                  kind = "Particle Particle Collisions"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </InteractionType>
+                <InteractionType Particle Fluid Collisions>
+                  <strings>
+                  kind = "Particle Fluid Collisions"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </InteractionType>
+                <InteractionType Three Body Reactions>
+                  <strings>
+                  kind = "Three Body Reactions"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </InteractionType>
+                <InteractionType Field Ionization Processes>
+                  <strings>
+                  kind = "Field Ionization Processes"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </InteractionType>
+                <InteractionType Decay Processes>
+                  <strings>
+                  kind = "Decay Processes"
+                  </strings>
+                  <attribs>
+                  <TxHierAttribSet hiddenProps>
+                    <options>
+                    isEstablished = 1
+                    </options>
+                  </TxHierAttribSet>
+                  </attribs>
+                </InteractionType>
+              </SubItems>
+            </Collisions>
+          </SubItems>
+        </Set>
+        <Set Histories>
+          <attribs>
+          <TxHierAttribSet hiddenProps>
+            <options>
+            required = 1
+            </options>
+          </TxHierAttribSet>
+          </attribs>
+          <SubItems items>
+            <ParticleHistory numMacroPtcls0>
+              <strings>
+              kind = "Number of Macroparticles"
+              description = ""
+              particles = "Ions"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ParticleHistory>
+            <ParticleHistory numMacroPtcls1>
+              <strings>
+              kind = "Number of Macroparticles"
+              description = ""
+              particles = "electrons"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ParticleHistory>
+            <FieldHistory magneticFieldEnergy0>
+              <strings>
+              kind = "Magnetic Field Energy"
+              description = ""
+              </strings>
+              <attribs>
+              <volume simulation region>
+              </volume>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 0
+                deactivated = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </FieldHistory>
+            <FieldHistory electricFieldEnergy0>
+              <strings>
+              kind = "Electric Field Energy"
+              description = ""
+              </strings>
+              <attribs>
+              <volume simulation region>
+              </volume>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </FieldHistory>
+            <ArrayHistory particleMomentum0>
+              <strings>
+              kind = "Particle Momentum"
+              description = ""
+              particles = "electrons"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ArrayHistory>
+            <ArrayHistory particleMomentum1>
+              <strings>
+              kind = "Particle Momentum"
+              description = ""
+              particles = "Ions"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ArrayHistory>
+            <ParticleHistory particleEnergy0>
+              <strings>
+              kind = "Particle Energy"
+              description = ""
+              particles = "electrons"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ParticleHistory>
+            <ParticleHistory particleEnergy1>
+              <strings>
+              kind = "Particle Energy"
+              description = ""
+              particles = "Ions"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ParticleHistory>
+            <FieldHistory electricFieldEnergy1>
+              <strings>
+              kind = "Electric Field Energy"
+              description = ""
+              </strings>
+              <attribs>
+              <volume simulation region>
+              </volume>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </FieldHistory>
+            <FieldHistory electricFieldEnergy2>
+              <strings>
+              kind = "Electric Field Energy"
+              description = ""
+              </strings>
+              <attribs>
+              <volume simulation region>
+              </volume>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 0
+                deactivated = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </FieldHistory>
+            <FieldHistory positionalField0>
+              <strings>
+              kind = "Field at Position"
+              description = ""
+              field = "please select"
+              coordinate 0 = "0.0"
+              coordinate 1 = "0.0"
+              coordinate 2 = "0.0"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                visibility = 1
+                required = 0
+                deactivated = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </FieldHistory>
+            <ComboHistory comboHistory0>
+              <strings>
+              kind = "Combination History"
+              </strings>
+              <attribs>
+              <TxHierAttribSet hiddenProps>
+                <options>
+                required = 0
+                deactivated = 1
+                </options>
+              </TxHierAttribSet>
+              </attribs>
+            </ComboHistory>
+          </SubItems>
+        </Set>
+      </SubItems>
+    </Node>
+    <UIState TreePropTab>
+      <attribs>
+      <View ThreeD>
+        <options>
+        defaultPerspectiveView = 1
+        defaultRenderScale = 0
+        perspectiveView = 1
+        renderScale = 0
+        </options>
+        <strings>
+        cameraPreset = "+z"
+        defaultCameraPreset = "+z"
+        defaultDrawMode = "View Solids"
+        drawMode = "View Solids"
+        </strings>
+        <attribs>
+        <Dialog VisProps>
+          <params>
+          defaultLineWidth = 1.00000000000000e+00
+          defaultPointSize = 1.00000000000000e+00
+          lineWidth = 1.00000000000000e+00
+          pointSize = 1.00000000000000e+00
+          </params>
+          <strings>
+          colorByProperty = "color"
+          defaultColorByProperty = "color"
+          defaultSelectionMode = "Select Solid"
+          selectionMode = "Select Solid"
+          </strings>
+        </Dialog>
+        </attribs>
+      </View>
+      </attribs>
+    </UIState>
+  </Tab>
+  <Tab Visualize>
+    <attribs>
+    <OpenedAnalysisTools TAB0>
+      <options>
+      annotationLevel = 2
+      timeSliderPosition = 0
+      </options>
+      <attribs>
+      <AnalysisTool Data Overview>
+        <options>
+        clipMode = 0
+        defaultClipMode = 0
+        defaultIsosurfaceMode = 0
+        defaultLogColor = 0
+        defaultNumIso = 5
+        defaultParticleSize = 2
+        defaultParticleSymbol = 6
+        isoSurfaceMode = 0
+        logColor = 0
+        numIso = 5
+        particleSize = 1
+        particleSymbol = 6
+        </options>
+        <params>
+        defaultParticleLineSize = 2e-05
+        particleLineSize = 2e-05
+        </params>
+        <prmvecs>
+        defaultPlaneNormal = [0 0 1]
+        defaultPlaneOrigin = [0 0 0]
+        defaultPlaneUp = [0 0 0]
+        planeNormal = [0 0 1]
+        planeOrigin = [0 0 0]
+        planeUp = [0 0 0]
+        </prmvecs>
+        <strvecs>
+        checkedVars = ["electrons0"]
+        </strvecs>
+      </AnalysisTool>
+      </attribs>
+    </OpenedAnalysisTools>
+    </attribs>
+  </Tab>
+  <Tab Run>
+    <attribs>
+    <RunTime Parameters>
+      <strings>
+      dt = "2.3932974402680663e-13"
+      dumpAtZero = "true"
+      dumpPeriodicity = "500"
+      noCommunicationFiles = "false"
+      noParticleSorting = "false"
+      nsteps = "6268000"
+      restartDump = ""
+      userSpecified = ""
+      </strings>
+    </RunTime>
+    <RunTime Run Mode>
+      <strings>
+      runMethod = "CTK_SERIAL_RUN"
+      </strings>
+    </RunTime>
+    </attribs>
+  </Tab>
+  <Tab Analyze>
+  </Tab>
+</SDFfile>

@@ -1,0 +1,224 @@
+#######################################################
+#
+# This PRE file,
+#   twostream.pre,
+# was generated from the simulation definition file,
+#   twostream.sdf,
+# by the VSim 11.0.0 build 37789 translator.
+# Any changes to this file will be lost if the
+# translator is rerun.
+#
+#######################################################
+
+#######################################################
+# User defined constants and parameters
+#######################################################
+
+$ import verbosity
+$ import mathphys
+
+$ IONMASS = 6.63000000000000e-26
+$ Te = (0.2)
+$ Ti = (0.2)
+$ ne = (1e17)
+$ wpe = (sqrt(ne*ELEMCHARGE**2/EPSILON0/ELECMASS))
+$ Te_kelvin = (11600*Te)
+$ mi = (1.67355e-27)
+$ dt = (4.26961e-3/wpe)
+$ Cs = (sqrt(Te_kelvin*KB/mi))
+$ vte = (sqrt(Te*ELEMCHARGE/ELECMASS))
+$ nx = (2048.0)
+$ ny = (256.0)
+$ Lx = (0.006)
+$ Ly = (0.05)
+$ dx = (Lx/(nx-1))
+$ cfl_maximal_v = (vte*7)
+$ cfl_grid_vel = (dx/dt)
+$ cfl_ratio = (cfl_grid_vel/cfl_maximal_v)
+$ vti = (sqrt(ELEMCHARGE*Ti/mi))
+
+#######################################################
+# Simulation definition from the basic settings
+#######################################################
+$ VPMW_DIELECTRIC_SHAPE_NAME_ARRAY = "" 
+$ VPMW_DIELECTRIC_SHAPE_BOUNDARY_NAME_ARRAY = "" 
+$ VPMW_DIELECTRIC_SHAPE_MATERIAL_ARRAY = "" 
+$ VPMW_PERMITTIVITIES_DICT = "" 
+
+$ VPMW_COORDINATE_SYSTEM = "cartesian"
+# cylindrical not found.
+$ VPMW_GRID_SPACING = "uniform"
+$ VPMW_NDIM = "1"
+$ VPMW_PRECISION = "double"
+$ VPMW_USE_GPU = "False"
+# electromagnetic not found.
+$ VPMW_SIMULATION_TYPE = "electrostatic"
+# magnetostatic not found.
+# no field solver not found.
+# prescribed fields not found.
+# electromagnetic.background permittivity not found.
+# electromagnetic.dielectric solver not found.
+$ VPMW_INCLUDE_PARTICLES = "True"
+$ VPMW_MAX_ELECTRON_DENSITY = "2e17"
+$ VPMW_MAX_ELECTRON_TEMP_EV = "0.05"
+# estimated max electron temperature (eV) not found.
+$ VPMW_DUMP_NODAL_FIELDS = "True"
+# reduced not found.
+# monte carlo not found.
+# reactions not found.
+# reactions.collision order not found.
+$ VPMW_RESTORE_GRID_BNDRY = "False"
+$ VPMW_DECOMP = "default"
+$ VPM_PEC_NORMAL_INTERIOR = "solid"
+$ VPMW_TOP_LEVEL_VERBOSITY = VPM_INFO
+$ VPMW_GRID_TYPE = UniformCartesian
+
+#######################################################
+# Import needed system macros
+#######################################################
+
+$ import VSim
+
+#######################################################
+# User defined functions
+#######################################################
+
+
+#######################################################
+# User defined space-time functions
+#######################################################
+
+$ vel_drifte = (gauss(vte,2*vte))
+$ vel_i = (gauss(vti))
+$ vel_e = (gauss(vte))
+
+#######################################################
+#
+# Ordered blocks
+#
+#######################################################
+
+#######################################################
+# Translation of the grid
+#######################################################
+
+$ VPMW_NUM_GUARD_CELLS = 1
+$ VPMW_NUM_GUARD_CELLSP1 = 2
+$ VPMW_BGN0 = 0.00000000000000e+00
+$ VPMW_BGN1 = 0.00000000000000e+00
+
+$ VPMW_L0 = Lx - 0.0
+$ VPMW_L1 = Ly - 0.0
+
+$ VPMW_N0 = int(nx)
+
+# Derived grid variables.  Here for partial processing
+$ VPMW_UB0P1 = VPMW_N0 + 1
+$ VPMW_UB1P1 = VPMW_N1 + 1
+$ VPMW_UB2P1 = VPMW_N2 + 1
+$ VPMW_END0 = VPMW_BGN0 + VPMW_L0
+$ VPMW_END1 = VPMW_BGN1 + VPMW_L1
+$ VPMW_END2 = VPMW_BGN2 + VPMW_L2
+# Average cell sizes
+$ VPMW_DL0 = VPMW_L0/VPMW_N0
+$ VPMW_DL1 = VPMW_L1/VPMW_N1
+$ VPMW_DL2 = VPMW_L2/VPMW_N2
+$ VPMW_DLI0 = 1./VPMW_DL0
+$ VPMW_DLI1 = 1./VPMW_DL1
+$ VPMW_DLI2 = 1./VPMW_DL2
+$ VPMW_DLISQ = VPMW_DLI0**2 + (VPMW_NDIM>1)*VPMW_DLI1**2 + (VPMW_NDIM>2)*VPMW_DLI2**2
+$ VPMW_DLI = math.sqrt(VPMW_DLISQ)
+
+$ VPMW_PERIODIC_DIRS = [0]
+
+# Requires VPMW_N0[1,2], VPMW_L0[1,2], VPMW_BGN0[1,2]
+#
+# For UniformCartesian, defines:
+#     VPM_NX, VPM_NY, VPM_NZ, VPM_LX, VPM_LY, VPM_LZ,
+#     VPM_BGNX, VPM_BGNY, VPM_BGNZ,
+#     VPM_ENDX, VPM_ENDY, VPM_ENDZ,
+#     VPM_NXP1, VPM_NYP1, VPM_NZP1,
+#     VPM_NXM1, VPM_NYM1, VPM_NZM1,
+#     VPM_DX, VPM_DY, VPM_DZ,
+#     VPM_DXI, VPM_DYI, VPM_DZI,
+#     VPM_DL, VPM_DLI
+# For Cylindrical, defines:
+#     VPM_NZ, VPM_NR, VPM_NPHI, VPM_LZ, VPM_LR, VPM_LPHI,
+#     VPM_BGNR, VPM_BGNR, VPM_BGNPHI,
+#     VPM_ENDZ, VPM_ENDR, VPM_ENDPHI,
+#     VPM_NZP1, VPM_NRP1, VPM_NPHIP1,
+#     VPM_NZM1, VPM_NRM1, VPM_NPHIM1,
+#     VPM_DZ, VPM_DR, VPM_DPHI,
+#     VPM_DZI, VPM_DRI, VPM_DPHII,
+#     VPM_DL, VPM_DLI
+setGridData()
+
+
+#######################################################
+# Translation of the time group
+#######################################################
+
+$ VPMW_DMFRAC = "0.5"
+$ VPMW_CFL_NUMBER = "0.95"
+$ VPMW_DT = "dt"
+$ VPMW_NSTEPS = 6268000
+$ VPMW_DUMP_PERIOD = 500
+$ VPMW_DUMP_GROUP_SIZE = "1"
+
+# Requires VPMW_SIMULATION_TYPE
+# For Electromagnetic:
+#   if VPMW_DT not defined
+#     Requires LIGHTSPEED, DLI
+#     Will calculate VPMW_DT based on CFL
+# For Electrostatic:
+#   Requires VPMW_MAX_ELECTRON_DENSITY, VPMW_MAX_ELECTRON_TEMP_EV
+setTimingData()
+
+#######################################################
+#
+# Unordered blocks
+#
+#######################################################
+
+#######################################################
+# Translation of Solver
+#######################################################
+
+addBaseSolver(gmres, 30, classic)
+addPreconditioner(multigrid, DD, 10, GaussSeidel, 3, both, Jacobi, 1.33300000000000e+00, 0.00000000000000e+00, increasing)
+# This writes preconditioner, so it must be last.
+addPoissonSolver(1.0, 500, 1.00000000000000e-08, r0)
+
+#######################################################
+# Translation of Particles
+#######################################################
+
+addParticleSpeciesLoader(particleLoader0, electrons, initializeOnly, relativeDensity, 1.0, bit-reversed, functionalVelocity, vel_drifte, vel_e, vel_e, [0.0, 0.0, 0.0], [Lx, 0.5, 0.0])
+addParticleSpecies(electrons, nonRelBoris, 1.e17, constantWeights, computedWeights, 10000.0)
+addNodalExtrapNeed()
+
+addParticleSpeciesLoader(particleLoader0, Ions, initializeOnly, relativeDensity, 1.0, bit-reversed, functionalVelocity, vel_i, vel_i, vel_i, [0.0, 0.0, 0.0], [Lx, 0.5, 0.0])
+addParticleSpecies(Ions, nonRelBoris, 1., 1.0, 13.6, 1.e17, constantWeights, computedWeights, 10000.0)
+addNodalExtrapNeed()
+
+#######################################################
+# Translation of Histories
+#######################################################
+
+addMacroParticleCountHistory(numMacroPtcls0, Ions)
+addMacroParticleCountHistory(numMacroPtcls1, electrons)
+addElectricFieldEnergyHistory(electricFieldEnergy0, simulationRegion)
+addParticleMomentumHistory(particleMomentum0, electrons)
+addParticleMomentumHistory(particleMomentum1, Ions)
+addParticleEnergyHistory(particleEnergy0, electrons)
+addParticleEnergyHistory(particleEnergy1, Ions)
+addElectricFieldEnergyHistory(electricFieldEnergy1, simulationRegion)
+
+#######################################################
+#
+# Finalize
+#
+#######################################################
+
+finalize()
+
